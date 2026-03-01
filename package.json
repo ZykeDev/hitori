@@ -1,0 +1,12 @@
+{
+  "name": "com.noya.hitori",
+  "version": "1.0.0",
+  "displayName": "Hitori",
+  "description": "A simple implementation of the Hitori Puzzle in C#, usable with Unity.",
+  "unity": "6000.0",
+  "licensesUrl": "https://raw.githubusercontent.com/ZykeDev/hitori/refs/heads/main/LICENSE",
+  "author": {
+    "name": "Marco Vincenzi",
+    "url": "https://github.com/ZykeDev"
+  }
+}
